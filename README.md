@@ -14,6 +14,8 @@
 
 Nome do aluno e seu link do linkedin e github
 
+[Foto utilizada de inspiração para o site:](diatinf-x.jpg)
+
 ### Frontend mobile no navegador
 
 > Publica aqui o print da aplicação react native no navegador
