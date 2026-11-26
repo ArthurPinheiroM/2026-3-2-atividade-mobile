@@ -12,16 +12,35 @@
 ---
 ## Relato da atividade
 
-Nome do aluno e seu link do linkedin e github
+- **Aluno**: Arthur Medeiros Pinheiro
+- **GitHub**: [https://github.com/ArthurPinheiroM](https://github.com/ArthurPinheiroM)
+- **LinkedIn**: 
 
 [Foto utilizada de inspiração para o site:](diatinf-x.jpg)
 
+### Sobre a aplicação (`web/`)
+
+A aplicação **Diatinf X** foi criada em **React Native + Expo (Expo Router)** no diretório [`web/`](web/), com design responsivo para **celular** (cabeçalho superior compacto e barra de navegação inferior fixa) e **computador/tablet** (layout em colunas com barra lateral de navegação, feed central e painel lateral de tópicos e estatísticas).
+
+- **Paleta de cores aplicada**:
+  - `#ffffff` (Branco)
+  - `#00383f` (Verde-petróleo DIATINF)
+  - `#323232` (Cinza grafite)
+  - `#000000` (Preto)
+- **Como executar**:
+  ```bash
+  cd web
+  npm install
+  npx expo start
+  ```
+  - Pressione `w` para abrir no navegador (`npm run web`) ou escaneie o QR Code no Expo Go no celular.
+
 ### Frontend mobile no navegador
 
-> Publica aqui o print da aplicação react native no navegador
+![Aplicação Diatinf X no navegador do computador](computador.png)
 
 ### Frontend mobile no celular
 
-> Publica aqui o print da aplicação react native no celular
+![Aplicação Diatinf X no celular](celular.png)
 
 ---
